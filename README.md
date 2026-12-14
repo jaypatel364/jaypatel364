@@ -170,18 +170,51 @@ Explore my repositories, follow my development journey, and check out the projec
 
 ---
 
-## 🤝 Let's Connect
+## 🌐 Connect With Me
 
-I'm always interested in connecting with developers, engineers, founders, and people building useful technology.
+I'm always happy to connect with developers, engineers, founders, and people building useful technology.
 
-- 🌐 **Website:** [jaypateldev.com](https://jaypateldev.com/)
-- 💼 **Development Services:** [Explore Services](https://jaypateldev.com/services/)
-- 📝 **Technical Blog:** [Read My Articles](https://jaypateldev.com/blog/)
-- 💻 **GitHub:** [@jaypatel364](https://github.com/jaypatel364)
-- 📬 **Contact:** [Get in Touch](https://jaypateldev.com/contact/)
+### 💼 Professional Profiles
+
+[![Website](https://img.shields.io/badge/Website-JayPatelDev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jaypateldev.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaypatelfullstack/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaypatel364)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/PatelPjay99909)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jaypateldev/)
+[![Bluesky](https://img.shields.io/badge/Bluesky-Follow-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/jaypateldev.bsky.social)
+
+### ✍️ Technical Writing & Developer Communities
+
+I share programming tutorials, engineering insights, practical development guides, and technical articles across multiple developer communities.
+
+[![DEV Community](https://img.shields.io/badge/DEV_Community-Follow_&_Read-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/jaypateldev)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Read_Articles-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@jaypateldev)
+[![Medium](https://img.shields.io/badge/Medium-Read_Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jaypateldev)
+[![HackerNoon](https://img.shields.io/badge/HackerNoon-Read_Stories-00FF00?style=for-the-badge&logo=hackernoon&logoColor=black)](https://hackernoon.com/u/jaypateldev)
+[![Plain English](https://img.shields.io/badge/Plain_English-Read_Articles-333333?style=for-the-badge)](https://plainenglish.io/author/jay-patel)
+[![Differ](https://img.shields.io/badge/Differ-Read_Articles-635BFF?style=for-the-badge)](https://differ.blog/@jaypateldev)
+[![Substack](https://img.shields.io/badge/Substack-Subscribe-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://jaypateldev.substack.com/)
+
+### 📝 Personal Technical Blog
+
+Explore my original tutorials, programming guides, and engineering articles on my website.
+
+[![Read My Blog](https://img.shields.io/badge/Personal_Blog-Explore_Articles-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jaypateldev.com/blog/)
+
+### 💼 Development Services
+
+Looking for full-stack development, backend engineering, API development, or modern web application development?
+
+[![Work With Me](https://img.shields.io/badge/Development_Services-Work_With_Me-16A34A?style=for-the-badge)](https://jaypateldev.com/services/)
+
+### 📬 Get In Touch
+
+- **Website:** https://jaypateldev.com/
+- **Contact:** https://jaypateldev.com/contact/
+- **GitHub:** https://github.com/jaypatel364
 
 ---
 
 <p align="center">
-  <strong>Building useful software. Exploring emerging technologies. Learning through engineering.</strong>
+  <strong>Building useful software. Sharing knowledge. Exploring emerging technologies.</strong>
 </p>
